@@ -1,0 +1,458 @@
+# 36-person research cohort: name variants, disambiguation filters, known exclusions.
+# tier: primary | secondary | specialist
+# variants: alternate spellings / pseudonyms / transliterations used for matching + queries
+# exclude_terms: tokens that, if present in a candidate title/creator string without a
+#                corroborating subject signal, mark the record as a likely wrong person.
+# known_exclusions: specific works by (or attributed to) this name that must NEVER be
+#                   classified as `Correspondence collection` (or unedited spoken transcripts).
+version: 1
+subjects:
+  # ------------------------- PRIMARY (10) -------------------------
+  - subject_id: kurt-vonnegut
+    canonical_name: "Kurt Vonnegut"
+    tier: primary
+    variants:
+      - "Kurt Vonnegut"
+      - "Kurt Vonnegut Jr."
+      - "Kurt Jr. Vonnegut"
+      - "Vonnegut"
+    exclude_terms:
+      - "Maus"
+    known_exclusions:
+      - "The Salmon of Doubt"
+      - "A Man Without a Country"
+
+  - subject_id: oliver-sacks
+    canonical_name: "Oliver Sacks"
+    tier: primary
+    variants:
+      - "Oliver Sacks"
+      - "Sacks"
+    exclude_terms:
+      - "Lawrence Sacks"
+      - "Stanley Sacks"
+    known_exclusions: []
+
+  - subject_id: kingsley-amis
+    canonical_name: "Kingsley Amis"
+    tier: primary
+    variants:
+      - "Kingsley Amis"
+      - "Robert Holden"
+      - "Brian Shelborne"
+    exclude_terms:
+      - "Martin Amis"
+    known_exclusions: []
+
+  - subject_id: christopher-hitchens
+    canonical_name: "Christopher Hitchens"
+    tier: primary
+    variants:
+      - "Christopher Hitchens"
+      - "Chris Hitchens"
+      - "Hitchens"
+    exclude_terms:
+      - "Peter Hitchens"
+      - "Yana Hitchens"
+    known_exclusions:
+      - "Letters to a Young Contrarian"
+      - "Arguably"
+
+  - subject_id: martin-amis
+    canonical_name: "Martin Amis"
+    tier: primary
+    variants:
+      - "Martin Amis"
+      - "Amis"
+    exclude_terms:
+      - "Kingsley Amis"
+    known_exclusions:
+      - "The War Against Cliché"
+
+  - subject_id: mark-leyner
+    canonical_name: "Mark Leyner"
+    tier: primary
+    variants:
+      - "Mark Leyner"
+      - "Leyner"
+    exclude_terms: []
+    known_exclusions: []
+
+  - subject_id: evelyn-waugh
+    canonical_name: "Evelyn Waugh"
+    tier: primary
+    variants:
+      - "Evelyn Waugh"
+      - "Waugh"
+    exclude_terms:
+      - "Arthur Waugh"
+      - "Alec Waugh"
+    known_exclusions:
+      - "The Letters of Evelyn Waugh"
+
+  - subject_id: nancy-mitford
+    canonical_name: "Nancy Mitford"
+    tier: primary
+    variants:
+      - "Nancy Mitford"
+      - "Nancy Lucie-Smith"
+      - "Nancy Pink"
+    exclude_terms:
+      - "Jessica Mitford"
+      - "Deborah Cavendish"
+      - "Unity Valkyrie Mitford"
+      - "Diana Mosley"
+      - "Pamela Mitford"
+    known_exclusions: []
+
+  - subject_id: john-le-carre
+    canonical_name: "John le Carré"
+    tier: primary
+    variants:
+      - "John le Carré"
+      - "John Le Carre"
+      - "David Cornwell"
+      - "David John Moore Cornwell"
+      - "le Carne"
+    exclude_terms: []
+    known_exclusions: []
+
+  - subject_id: george-saunders
+    canonical_name: "George Saunders"
+    tier: primary
+    variants:
+      - "George Saunders"
+      - "Saunders"
+    exclude_terms:
+      - "Saunders Comprehensive Review"
+      - "nursing"
+    known_exclusions: []
+
+  # ------------------------- SECONDARY (10) -------------------------
+  - subject_id: sam-lipsyte
+    canonical_name: "Sam Lipsyte"
+    tier: secondary
+    variants:
+      - "Sam Lipsyte"
+      - "Lipsyte"
+      - "Adam Lipsyte"
+    exclude_terms:
+      - "ESPN"
+      - "sports journalism award"
+    known_exclusions: []
+
+  - subject_id: donald-barthelme
+    canonical_name: "Donald Barthelme"
+    tier: secondary
+    variants:
+      - "Donald Barthelme"
+      - "Barthelme"
+      - "Donald Antrim Barthelme"
+    exclude_terms:
+      - "Barthelme the Elder"
+      - "Cynthia Barthelme"
+    known_exclusions: []
+
+  - subject_id: samuel-beckett
+    canonical_name: "Samuel Beckett"
+    tier: secondary
+    variants:
+      - "Samuel Beckett"
+      - "Beckett"
+      - "Samuel Barclay Beckett"
+    exclude_terms:
+      - "Jean-Luc Beckett"
+    known_exclusions: []
+
+  - subject_id: flannery-oconnor
+    canonical_name: "Flannery O'Connor"
+    tier: secondary
+    variants:
+      - "Flannery O'Connor"
+      - "Flannery O’Connor"
+      - "O'Connor"
+      - "O’Connor"
+      - "Mary Flannery O'Connor"
+    exclude_terms:
+      - "Frank O'Connor"
+    known_exclusions: []
+
+  - subject_id: philip-larkin
+    canonical_name: "Philip Larkin"
+    tier: secondary
+    variants:
+      - "Philip Larkin"
+      - "Larkin"
+      - "Philip Arthur Larkin"
+      - "Elizabeth Mountsey"
+      - "Brunette Coleman"
+    exclude_terms:
+      - "James Larkin"
+      - "Adam Larkin"
+    known_exclusions:
+      - "Selected Letters of Philip Larkin"
+
+  - subject_id: george-carlin
+    canonical_name: "George Carlin"
+    tier: secondary
+    variants:
+      - "George Carlin"
+      - "Carlin"
+    exclude_terms:
+      - "Jerry Carlin"
+    known_exclusions: []
+
+  - subject_id: stephen-fry
+    canonical_name: "Stephen Fry"
+    tier: secondary
+    variants:
+      - "Stephen Fry"
+      - "Fry"
+      - "Stephen John Fry"
+    exclude_terms:
+      - "Glen Fry"
+    known_exclusions: []
+
+  - subject_id: david-mitchell-performer
+    canonical_name: "David Mitchell (comedian/actor)"
+    tier: secondary
+    variants:
+      - "David Mitchell"
+      - "Mitchell"
+      - "David James Mitchell"
+    exclude_terms:
+      - "Cloud Atlas"
+      - "Black Swan Green"
+      - "Bone Clocks"
+      - "Number9Dream"
+      - "numbereedream"
+      - "Thousand Autumns"
+      - "The Thousand Autumns of Jacob de Zoet"
+      - "novelist"
+      - "Slade House"
+    known_exclusions: []
+
+  - subject_id: norm-macdonald
+    canonical_name: "Norm Macdonald"
+    tier: secondary
+    variants:
+      - "Norm Macdonald"
+      - "Norm MacDonald"
+      - "Macdonald"
+    exclude_terms:
+      - "Angus Macdonald"
+      - "Gordon Macdonald"
+    known_exclusions: []
+
+  - subject_id: stanislaw-lem
+    canonical_name: "Stanisław Lem"
+    tier: secondary
+    variants:
+      - "Stanisław Lem"
+      - "Stanislaw Lem"
+      - "Lem"
+    exclude_terms:
+      - "Franz Lem"
+    known_exclusions: []
+
+  # ------------------------- SPECIALIST (16) -------------------------
+  - subject_id: hunter-s-thompson
+    canonical_name: "Hunter S. Thompson"
+    tier: specialist
+    variants:
+      - "Hunter S. Thompson"
+      - "Hunter Thompson"
+      - "Dr. Fear"
+      - "Raoul Duke"
+    exclude_terms:
+      - "Thompson advertising"
+    known_exclusions:
+      - "Letter to the Business Editor"
+
+  - subject_id: hannah-arendt
+    canonical_name: "Hannah Arendt"
+    tier: specialist
+    variants:
+      - "Hannah Arendt"
+      - "Arendt"
+      - "Johanna Fuchsstein Arendt"
+    exclude_terms:
+      - "Hannah Arendt Center fellowship announcement"
+    known_exclusions:
+      - "The Life of the Mind"
+
+  - subject_id: mary-mccarthy
+    canonical_name: "Mary McCarthy"
+    tier: specialist
+    variants:
+      - "Mary McCarthy"
+      - "McCarthy"
+    exclude_terms:
+      - "Melissa McCarthy"
+      - "Joseph McCarthy"
+      - "Megan McCarthy"
+    known_exclusions: []
+
+  - subject_id: groucho-marx
+    canonical_name: "Groucho Marx"
+    tier: specialist
+    variants:
+      - "Groucho Marx"
+      - "Julius Henry Marx"
+      - "Marx"
+    exclude_terms:
+      - "Karl Marx"
+      - "Groucho Marxism"
+    known_exclusions: []
+
+  - subject_id: christopher-buckley
+    canonical_name: "Christopher Buckley (satirist)"
+    tier: specialist
+    variants:
+      - "Christopher Buckley"
+      - "Buckley"
+    exclude_terms:
+      - "poet"
+      - "poetry"
+      - "Cruising State"
+      - "William F. Buckley"
+      - "Buckley's list"
+    known_exclusions: []
+
+  - subject_id: pj-orourke
+    canonical_name: "P. J. O'Rourke"
+    tier: specialist
+    variants:
+      - "P. J. O'Rourke"
+      - "P.J. O'Rourke"
+      - "Patrick Jake O'Rourke"
+      - "O'Rourke"
+      - "O’Rourke"
+    exclude_terms:
+      - "Eugene O'Rourke"
+      - "Roseanne O'Rourke"
+    known_exclusions: []
+
+  - subject_id: dennis-miller
+    canonical_name: "Dennis Miller (comedian)"
+    tier: specialist
+    variants:
+      - "Dennis Miller"
+      - "Miller"
+    exclude_terms:
+      - "actor"
+      - "football"
+      - "chemistry"
+      - "professor"
+      - "Dennis Miller chemist"
+    known_exclusions: []
+
+  - subject_id: sam-harris
+    canonical_name: "Sam Harris (author/podcaster)"
+    tier: specialist
+    variants:
+      - "Sam Harris"
+      - "Harris"
+      - "Sam Benjamin Harris"
+    exclude_terms:
+      - "singer"
+      - "Star Search"
+      - "actor"
+      - "athlete"
+      - "rugby"
+      - "Sam Harris rugby league"
+    known_exclusions: []
+
+  - subject_id: norman-mailer
+    canonical_name: "Norman Mailer"
+    tier: specialist
+    variants:
+      - "Norman Mailer"
+      - "Mailer"
+    exclude_terms:
+      - "Barbara Mailer"
+    known_exclusions:
+      - "The Armies of the Night"
+
+  - subject_id: vladimir-nabokov
+    canonical_name: "Vladimir Nabokov"
+    tier: specialist
+    variants:
+      - "Vladimir Nabokov"
+      - "Nabokov"
+      - "Vladimir Sirin"
+      - "V. Nabokoff"
+    exclude_terms:
+      - "Dmitri Nabokov translation review"
+    known_exclusions: []
+
+  - subject_id: edmund-wilson
+    canonical_name: "Edmund Wilson"
+    tier: specialist
+    variants:
+      - "Edmund Wilson"
+      - "Wilson"
+      - "Edmund Wilson Jr."
+    exclude_terms:
+      - "Woodrow Wilson"
+      - "Logan Wilson"
+    known_exclusions: []
+
+  - subject_id: william-gaddis
+    canonical_name: "William Gaddis"
+    tier: specialist
+    variants:
+      - "William Gaddis"
+      - "Gaddis"
+    exclude_terms:
+      - "Jim Gaddis"
+    known_exclusions: []
+
+  - subject_id: paul-beatty
+    canonical_name: "Paul Beatty"
+    tier: specialist
+    variants:
+      - "Paul Beatty"
+      - "Beatty"
+    exclude_terms:
+      - "Warren Beatty"
+      - "Beatrice"
+    known_exclusions: []
+
+  - subject_id: richard-feynman
+    canonical_name: "Richard Feynman"
+    tier: specialist
+    variants:
+      - "Richard Feynman"
+      - "Richard P. Feynman"
+      - "Richard Phillips Feynman"
+      - "Feynman"
+    exclude_terms:
+      - "Michelle Feynman"
+    known_exclusions:
+      - "The Pleasure of Finding Things Out"
+
+  - subject_id: harold-bloom
+    canonical_name: "Harold Bloom"
+    tier: specialist
+    variants:
+      - "Harold Bloom"
+      - "Bloom"
+      - "Harold Thomas Bloom"
+    exclude_terms:
+      - "Harold Bloom orchid"
+      - "bloom taxonomy"
+    known_exclusions: []
+
+  - subject_id: douglas-adams
+    canonical_name: "Douglas Adams"
+    tier: specialist
+    variants:
+      - "Douglas Adams"
+      - "Adams"
+      - "Douglas Noel Adams"
+    exclude_terms:
+      - "Jane Adams"
+      - "Adams family"
+    known_exclusions:
+      - "The Salmon of Doubt"

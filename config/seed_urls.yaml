@@ -1,0 +1,76 @@
+# Seed URLs canonicalized + verified on first run (`corpus-ingest verify-urls --include-seeds`).
+# Includes deliberately broken Google Books slugs and Paris Review tracking-param seeds so the
+# verifier records real redirect/404 behavior and provenance rather than assuming liveness.
+version: 1
+seeds:
+  - seed_id: loc-kurt-vonnegut-papers
+    subject_id: kurt-vonnegut
+    purpose: "Library of Congress Manuscript Division finding aid (Vonnegut papers)"
+    url: "https://www.loc.gov/item/mm83085726/"
+    expected_item_type: "Archival correspondence"
+
+  - seed_id: ia-vonnegut-correspondence
+    subject_id: kurt-vonnegut
+    purpose: "Internet Archive details page (lending-restricted example)"
+    url: "https://archive.org/details/kurtvonnegutlet0000vonu"
+    expected_item_type: "Correspondence collection"
+
+  - seed_id: ol-kurt-vonnegut-works
+    subject_id: kurt-vonnegut
+    purpose: "Open Library author works page"
+    url: "https://openlibrary.org/people/anon2799170/books"
+    expected_item_type: "Other"
+
+  - seed_id: googlebooks-hitchens-broken-slug
+    subject_id: christopher-hitchens
+    purpose: "Deliberately broken Google Books slug seed (expect 404 / redirect to search)"
+    url: "https://books.google.com/books?id=&q=christopher+hitchens+letters"
+    expected_item_type: "Other"
+
+  - seed_id: googlebooks-amis-broken-slug
+    subject_id: martin-amis
+    purpose: "Deliberately broken Google Books slug seed (expect 404)"
+    url: "https://books.google.com/books/edition/The_Info/INVALID_SLUG_XXXX"
+    expected_item_type: "Other"
+
+  - seed_id: parisreview-hitchens-tracking
+    subject_id: christopher-hitchens
+    purpose: "Paris Review interview with tracking params (must canonicalize utm_*/mc_* away)"
+    url: "https://preview.theparisreview.org/interviews/4466/the-art-of-fiction-no-128-christopher-hitchens?utm_source=newsletter&utm_medium=email&mc_cid=abc123&mc_eid=def456&fbclid=zx9"
+    expected_item_type: "Interview"
+
+  - seed_id: parisreview-amis-tracking
+    subject_id: martin-amis
+    purpose: "Paris Review Interview No. 153 with tracking params"
+    url: "https://www.theparisreview.org/interviews/1747/the-art-of-fiction-no-153-martin-amis?utm_campaign=weekly&mc_cid=deadbeef"
+    expected_item_type: "Interview"
+
+  - seed_id: cspan-macdonald
+    subject_id: norm-macdonald
+    purpose: "C-SPAN person/video page candidate"
+    url: "https://www.c-span.org/person/?normmacdonald"
+    expected_item_type: "Television program"
+
+  - seed_id: cspan-sacks
+    subject_id: oliver-sacks
+    purpose: "C-SPAN video event candidate"
+    url: "https://www.c-span.org/video/?401225-1/oliver-sacks"
+    expected_item_type: "Television program"
+
+  - seed_id: archivegrid-le-carre
+    subject_id: john-le-carre
+    purpose: "ArchiveGrid pre-built search (manual-review lead if robots disallow)"
+    url: "https://researchworks.oclc.org/archivegrid/?q=%22David+Cornwell%22+OR+%22John+le+Carr%22&searchType=standard"
+    expected_item_type: "Archival correspondence"
+
+  - seed_id: youtube-hitchens-debate
+    subject_id: christopher-hitchens
+    purpose: "YouTube candidate for caption-track inspection (metadata only, no media download)"
+    url: "https://www.youtube.com/watch?v=EXAMPLEHITCHENS"
+    expected_item_type: "Debate"
+
+  - seed_id: haiti-archive-sacks
+    subject_id: oliver-sacks
+    purpose: "Wellman Archives / public finding-aid style page (never mark as full text)"
+    url: "https://oac.cdlib.org/findaid/ark:/13030/tf3g50037d/"
+    expected_item_type: "Archival correspondence"
